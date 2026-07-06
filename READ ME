@@ -1,0 +1,33 @@
+# My Static Website
+
+## Project Overview
+This project demonstrates how to deploy a simple static website using GitHub Pages.
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+- GitHub Pages
+
+## Features
+- Responsive webpage
+- Modern gradient background
+- Interactive JavaScript button
+- Hosted using GitHub Pages
+
+## Project Structure
+
+```
+my-static-website/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## Live Website
+https://shreenandu53-cyber.github.io/my-static-website/
+
+## GitHub Repository
+https://github.com/shreenandu53-cyber/my-static-website
